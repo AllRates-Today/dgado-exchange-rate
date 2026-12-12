@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by Dirección General de Aduanas (DGA) — 1 rate. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-12 by Dirección General de Aduanas (DGA) — 1 rate. Updated 2026-12-12.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | DOP | reference | 62.149 |
+| USD | DOP | reference | 62.2909 |
 
 </details>
 
