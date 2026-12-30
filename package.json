@@ -1,6 +1,6 @@
 {
   "name": "dgado-exchange-rate",
-  "version": "1.3.33",
+  "version": "1.3.34",
   "description": "Official Dirección General de Aduanas (DGA) (Dominican Republic) daily exchange rates — 1 currency vs DOP, history since 2016. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "dgado",
