@@ -32,11 +32,11 @@ The image is rendered live, so it follows the tax authority's publications on np
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Dirección General de Aduanas (DGA) — 1 rate. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Dirección General de Aduanas (DGA) — 1 rate. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | DOP | reference | 61.514 |
+| USD | DOP | reference | 61.7851 |
 
 </details>
 
